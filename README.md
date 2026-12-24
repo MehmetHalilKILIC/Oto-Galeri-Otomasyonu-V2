@@ -8,7 +8,7 @@ Galerideki araçları, müşterileri ve satışları takip etmek için C# ve Win
 - **Müşteriler** bölümünde ad, soyad ve telefon bilgilerini kaydediyoruz.
 - **Satışlar** bölümünde aracı ve müşteriyi seçip satış tutarını giriyoruz. Satılan araç stoktan düşüyor.
 
-[Sunum](Ders/V2/Sunum-V2.pptx) · [Video](Ders/V2/Tanitim-V2.mp4) · [Çevrimdışı oynatıcı](Ders/V2/Tanitim-V2.html)
+[Kısa sunum](Ders/V2/Sunum-V2.pptx) · [Kod örnekli sunum](Ders/V2/Sunum-V2-Kodlu.pptx) · [Video](Ders/V2/Tanitim-V2.mp4) · [Çevrimdışı oynatıcı](Ders/V2/Tanitim-V2.html)
 
 ![Araç listesi](Ders/V2/Envanter.png)
 
