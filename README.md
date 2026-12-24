@@ -9,6 +9,10 @@ Galerideki araçları ve müşterileri takip eden Windows Forms uygulaması. Bir
 
 ## Sunum dosyaları
 
+Videoyu bilgisayara indirmek için [MP4 dosyasını açın](Ders/V2/Tanitim-V2.mp4) ve GitHub dosya ekranında **Download raw file** düğmesini kullanın. İndirdiğiniz dosyayı oynatıcıda açın.
+
+**Çevrimdışı yedek** olarak [Tanitim-V2.html](Ders/V2/Tanitim-V2.html) dosyasını da aynı şekilde indirin. Edge veya Chrome ile açıp **Oynat** düğmesine basın. Bu dosya aynı 10 ekranı 66 saniyede gösterir ve video kod çözücüsü gerektirmez.
+
 Sınıfta kullanmak için [8 slaytlık PowerPoint sunumunu](Ders/V2/Sunum-V2.pptx) ve [66 saniyelik tanıtım videosunu](Ders/V2/Tanitim-V2.mp4) birlikte USB belleğe kopyalayın. Video sessizdir. Yedinci slaytta ayrı dosya olarak açın. Slaytlarda konuşmacı notları bulunur.
 
 [İlk sürümün sunumu ve videosu](Ders/Ilk-Surum/) önceki arayüzü gösterir.
@@ -42,3 +46,4 @@ Visual Studio ile geliştirmek için .NET masaüstü geliştirme iş yükü ve .
 - Tutarlar tam sayı kuruş olarak tutulur. Ondalık ayırıcı virgüldür.
 - Satışa bağlanmış kayıtlar silinemez. Aynı araç iki kez satılamaz. Satış iptali yoktur.
 - Uygulama tek kullanıcıya yönelik bir ders projesidir. Veritabanı şifrelenmez. Örnek verilerle çalışın ve veritabanı dosyalarını paylaşmayın.
+
