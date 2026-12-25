@@ -50,6 +50,16 @@ namespace GaleriV2
             head.Anchor=AnchorStyles.Top|AnchorStyles.Left|AnchorStyles.Right;
             Caption(head,"Oto Galeri   /   V2",24,22,280,17).ForeColor=Color.White;
             if(demo)Caption(head,"DEMO",296,30,100,10).ForeColor=Color.Aquamarine;
+            if(!demo)
+                ActionButton(head,"Demo",348,21,96,()=>{
+                    using(var sample=new Store(":memory:")){
+                        Program.Seed(sample);
+                        using(var form=new MainForm(sample,true)) form.ShowDialog(this);
+                    }
+                },green);
+            ActionButton(head,"Tanıtım",454,21,128,()=>{
+                using(var player=new Tanitim()) player.ShowDialog(this);
+            },green);
             string[] names={"Araçlar","Müşteriler","Satışlar"};
             for(int i=0;i<3;i++){
                 int t=i;tabs[i]=ActionButton(head,names[i],600+i*158,21,146,()=>Switch(t),navy);

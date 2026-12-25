@@ -12,7 +12,11 @@ if(!(Test-Path $package)){
 if((Get-FileHash $package -Algorithm SHA256).Hash -ne '1483E72DE600665E14C2706BDB6A7653BA4177C1B36942B62EF22A4C76C2BB46'){throw 'SQLite package checksum mismatch.'}
 Expand-Archive -LiteralPath $package -DestinationPath "$build\packages" -Force
 Copy-Item "$build\packages\lib\net46\System.Data.SQLite.dll","$build\packages\build\net46\x64\SQLite.Interop.dll" -Destination $build -Force
-$refs=@('/nologo','/platform:x64',"/reference:$build\System.Data.SQLite.dll","$PSScriptRoot\Galeri\Store.cs")
+$refs=@('/nologo','/codepage:65001','/platform:x64',"/reference:$build\System.Data.SQLite.dll","$PSScriptRoot\Galeri\Store.cs")
+$refs += "$PSScriptRoot\Galeri\Tanitim.cs"
+foreach($png in Get-ChildItem "$PSScriptRoot\Galeri\Slaytlar\*.png"){
+    $refs += "/resource:$($png.FullName),Slayt$($png.Name)"
+}
 if($Test){
     & $csc "/out:$build\Tests.exe" @refs "$PSScriptRoot\Testler\Tests.cs"
     if($LASTEXITCODE){throw 'Test compilation failed.'}

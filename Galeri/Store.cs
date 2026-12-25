@@ -95,9 +95,10 @@ namespace GaleriV2
             var table=new DataTable();
             using(var cmd=Command(sql[tab]))
             using(var reader=cmd.ExecuteReader()) table.Load(reader);
-            if(!String.IsNullOrWhiteSpace(search))
+            string term=(search ?? "").Trim().ToLower(Tr);
+            if(term.Length>0)
                 for(int i=table.Rows.Count-1;i>=0;i--)
-                    if(Tr.CompareInfo.IndexOf(String.Join(" ",table.Rows[i].ItemArray),search.Trim(),CompareOptions.IgnoreCase)<0)
+                    if(String.Join(" ",table.Rows[i].ItemArray).ToLower(Tr).IndexOf(term,StringComparison.Ordinal)<0)
                         table.Rows.RemoveAt(i);
             return table;
         }

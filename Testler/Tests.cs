@@ -16,6 +16,13 @@ class Tests
     }
     static void Main()
     {
+        int[] starts={0,6000,12000,19000,25000,31000,37000,43000,51000,58000};
+        for(int i=0;i<starts.Length;i++){
+            Verify(Sunum.Konum(i)==starts[i] && Sunum.Slayt(starts[i])==i);
+            Verify(Sunum.Slayt(Sunum.Konum(i+1)-1)==i);
+            using(var frame=Sunum.Resim(i)) Verify(frame.Width>0 && frame.Height>0);
+        }
+        Verify(Sunum.Konum(-1)==0 && Sunum.Konum(10)==66000 && Sunum.Slayt(66000)==9);
         string file=Path.Combine(Path.GetTempPath(),Guid.NewGuid()+".db");
         try{
             using(var s=new Store(file)){

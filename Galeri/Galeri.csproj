@@ -7,6 +7,9 @@
     <AssemblyName>OtoGaleriV2</AssemblyName>
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Slaytlar\*.png">
+      <LogicalName>Slayt%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
     <PackageReference Include="Stub.System.Data.SQLite.Core.NetFramework" Version="1.0.113.3" />
   </ItemGroup>
 </Project>
